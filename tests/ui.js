@@ -8,7 +8,7 @@ const { execFileSync } = require('child_process');
 const { DatabaseSync } = require('node:sqlite');
 const { app, BrowserWindow } = require('electron');
 
-const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'local-ocr-test-'));
+const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'nearsighted-walrus-test-'));
 process.env.LOCAL_OCR_WORKER = path.join(__dirname, 'fake_worker.py');
 process.env.LOCAL_OCR_OUTPUT = path.join(temp, 'output');
 app.setPath('userData', path.join(temp, 'profile'));

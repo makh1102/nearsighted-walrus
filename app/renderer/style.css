@@ -33,7 +33,8 @@ h2 { margin: 18px 0 6px; padding: 0 8px; font-size: 12px; font-weight: 500; colo
 /* sidebar */
 #sidebar { width: 236px; flex: none; display: flex; flex-direction: column; min-height: 0; padding: 10px 8px 8px; background: var(--bg); }
 .brand { display: flex; align-items: center; gap: 8px; padding: 2px 8px 12px; font-weight: 600; color: var(--text); }
-.logo { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 5px; background: var(--accent); font-size: 11px; font-weight: 700; color: #fff; }
+/* 32px is the logo's own pixel grid, so it stays crisp. */
+.logo { width: 32px; height: 32px; image-rendering: pixelated; }
 .nav { width: 100%; font-weight: 500; }
 .nav svg { color: var(--dim); }
 #count { color: var(--faint); margin-left: 4px; }
@@ -140,4 +141,4 @@ dialog::backdrop { background: #0008; }
 #toast { position: fixed; right: 16px; bottom: 16px; max-width: 420px; padding: 10px 14px; background: var(--raised); border: 1px solid var(--line-strong); border-radius: 8px; box-shadow: 0 8px 24px #0009; opacity: 0; pointer-events: none; transition: opacity .2s; overflow-wrap: anywhere; }
 #toast.show { opacity: 1; }
 
-@media (max-width: 1050px) { #sidebar { width: 184px; } #panel { width: 250px; } #stats { display: none; } }
+@media (max-width: 1050px) { #sidebar { width: 184px; } .brand { padding-left: 2px; padding-right: 0; font-size: 12px; white-space: nowrap; } #panel { width: 250px; } #stats { display: none; } }

@@ -187,7 +187,8 @@ app.whenReady().then(() => {
     height: 860,
     minWidth: 900,
     minHeight: 600,
-    title: 'Local OCR',
+    title: 'Nearsighted Walrus',
+    icon: path.join(__dirname, 'assets', 'logo.png'),
     backgroundColor: '#08090a',
     webPreferences: { preload: path.join(__dirname, 'preload.js') },
   });

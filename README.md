@@ -1,4 +1,6 @@
-# 🦭 Nearsighted Walrus
+<img src="app/assets/logo.png" alt="Pixel-art seal wearing round glasses" width="128">
+
+# Nearsighted Walrus
 
 A desktop OCR app that runs [DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2) entirely on your own GPU.
 Pick a file, choose the settings, press **Send**. Your documents never leave your computer.
@@ -52,8 +54,9 @@ cat > ~/.local/share/applications/nearsighted-walrus.desktop <<EOF
 [Desktop Entry]
 Type=Application
 Name=Nearsighted Walrus
-Comment=Local OCR with DeepSeek-OCR-2
+Comment=Local OCR using DeepSeek-OCR-2
 Exec="$PWD/app/node_modules/electron/dist/electron" "$PWD/app"
+Icon=$PWD/app/assets/logo.png
 Terminal=false
 Categories=Office;
 EOF
@@ -117,7 +120,7 @@ OpenDocument, HTML, CSV and plain text.
 **Results:** rendered view, Markdown, raw output, layout boxes and the page image. Text and cropped figures are
 written to `output/`; **Save…** copies them elsewhere.
 
-**History:** files, settings and results are kept in an SQLite database, `~/.config/local-ocr/history.db`. Your files
+**History:** files, settings and results are kept in an SQLite database, `~/.config/nearsighted-walrus/history.db`. Your files
 are only referenced by path, never copied. If one is moved or deleted, its text stays and the app says the file is no
 longer available.
 
