@@ -3,6 +3,24 @@
 A desktop OCR app that runs [DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2) entirely on your own GPU.
 Pick a file, choose the settings, press **Send**. Your documents never leave your computer.
 
+![Demo: adding a file, choosing settings, sending it and browsing the results](docs/demo.gif)
+
+[Watch it as an MP4](docs/demo.mp4). Recorded with the real model on the hardware listed below, using made-up sample files.
+
+## Screenshots
+
+**1. Add a file and choose the settings.** Nothing runs until you press Send.
+
+![The settings panel next to a preview of the file](docs/settings.png)
+
+**2. Read the result.** Tables stay tables, and figures are cropped out.
+
+![Rendered result with a table and a cropped chart](docs/result.png)
+
+**3. Check the layout.** Each block the model found is outlined on your page.
+
+![Layout view with labelled boxes around each block](docs/layout.png)
+
 ## What you need
 
 - Linux with an NVIDIA GPU. About 7 GB of GPU memory goes to the model, so 12 GB is comfortable.
@@ -131,6 +149,10 @@ The UI tests run the app headlessly against a fake backend.
 - **Offline:** the model is loaded with Hugging Face network access disabled, and the window blocks remote content.
 - **Safety:** the model's own code calls `eval()` on its output, which comes from your documents. The app restricts that to plain values.
 - **Attention:** PyTorch `eager` is used, so `flash-attn` does not need to be compiled.
+
+## Licence
+
+The code in this repository is released under the [MIT License](LICENSE).
 
 ## Credits
 
